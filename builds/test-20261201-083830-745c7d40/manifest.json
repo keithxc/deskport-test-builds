@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 4,
+  "testId": "test-20261201-083830-745c7d40",
+  "version": "2.9.3",
+  "sourceRepository": "https://github.com/keithxc/deskport",
+  "sourceRevision": "745c7d40253ef2d8739fdd316b91830fae5f165d",
+  "sourceArchiveUrl": "https://github.com/keithxc/deskport/archive/745c7d40253ef2d8739fdd316b91830fae5f165d.tar.gz",
+  "sourceNarHash": "sha256-qNOS+/7buWHsRToiHmXkg+0OfxR/ArXTrwUje8u9FR0=",
+  "sourceLockSha256": "82e2fe477f2a64c6adf2fa894a2919d9824ae8578a5f28f9c515d3457ed91611",
+  "coreRevision": "49c13048b9e91b8638335a87d20cf9c545039b6d",
+  "coreNarHash": "sha256-jxdMRnoyZtWXQHXmGhLeIbmst4Bsm16Hv4I5CY49R+M=",
+  "assets": [
+    {
+      "name": "DeskPort-2.9.3-macos-arm64.zip",
+      "url": "https://github.com/keithxc/deskport-test-builds/releases/download/test-20261201-083830-745c7d40/DeskPort-2.9.3-macos-arm64.zip",
+      "size": 96405060,
+      "sha256": "4347c17e02938497a6c200e64d42cce90100a9c45e0efd6452c19ca2c3634de8",
+      "nixHash": "sha256-Q0fBfgKThJemwgDmTULM6QEAqcReDv1kUsGcosNjTeg="
+    },
+    {
+      "name": "DeskPort-2.9.3-windows-x64-setup-full-test-20261201-083830-745c7d40.exe",
+      "url": "https://github.com/keithxc/deskport-test-builds/releases/download/test-20261201-083830-745c7d40/DeskPort-2.9.3-windows-x64-setup-full-test-20261201-083830-745c7d40.exe",
+      "size": 41586563,
+      "sha256": "516d205b52ab7fe9a8f0e17f78d0628e2c6029a5a6b92081db323a196428ad52",
+      "nixHash": "sha256-UW0gW1Krf+mo8OF/eNBijixgKaWmuSCB2zI6GWQorVI="
+    },
+    {
+      "name": "DeskPort-2.9.3-windows-x64-portable-full-test-20261201-083830-745c7d40.zip",
+      "url": "https://github.com/keithxc/deskport-test-builds/releases/download/test-20261201-083830-745c7d40/DeskPort-2.9.3-windows-x64-portable-full-test-20261201-083830-745c7d40.zip",
+      "size": 56611474,
+      "sha256": "3ba6c0b506d14e7ff4dc7b6150c4d948569ef8210437821fa1c7f8e7b733b56f",
+      "nixHash": "sha256-O6bAtQbRTn/03HthUMTZSFae+CEEN4Ifocf457cztW8="
+    }
+  ],
+  "macOS": {
+    "architecture": "arm64",
+    "testBuildId": "test-20261201-083830-745c7d40",
+    "verification": "Developer ID signatures, app and disk image notarization, stapled tickets, Gatekeeper after ZIP extraction, and bundled Sunshine loader smoke passed."
+  },
+  "linux": {
+    "architecture": "x86_64",
+    "method": "Native Nix build from the pinned source archive",
+    "output": "/nix/store/dpk0q8rfgqd36zxnf8ydkpdnjpggc4q6-deskport-2.9.3",
+    "verification": "Native Nix build, terminal-connect unit tests, and packaged CLI isolated host/browser test passed."
+  },
+  "windows": {
+    "architecture": "x64",
+    "verification": "Cross-built full NSIS Setup and portable ZIP including bin/deskport.exe console launcher; PE version and package layout audit passed."
+  },
+  "previousDesktopSource": "b16093962a57512cca94d98a48a882f613306871",
+  "previousMacOSRelease": "v2.9.3"
+}
