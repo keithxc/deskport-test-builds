@@ -1,0 +1,55 @@
+{
+  "test_build_id": "test-20261201-101954-082f6e8d",
+  "created_utc": "2026-12-01T10:47:18Z",
+  "version": "2.9.3",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_revision": "082f6e8d472ae20ee1eb87630d5398cf0d90f209",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/082f6e8d472ae20ee1eb87630d5398cf0d90f209.tar.gz",
+  "source_nar_hash": "sha256-LKuekvN8zlGn9avR5q4Qk7htXwZnRjGYWXYKPcWRZHA=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "store_path": "/nix/store/i9p84hsq8q44dzjzcpm5l6vz7y218n2y-deskport-2.9.3"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.3-macos-arm64.zip",
+      "size": 96429532,
+      "sha256": "b50b730e23c53e345dc6f1c2a01e491c5361dc81e80957d34c07634205d2aa1e",
+      "nix_sri": "sha256-tQtzDiPFPjRdxvHCoB5JHFNh3IHoCVfTTAdjQgXSqh4=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    },
+    "windows_x64_setup": {
+      "name": "DeskPort-2.9.3-windows-x64-setup-full-test-20261201-101954-082f6e8d.exe",
+      "size": 41616000,
+      "sha256": "fb05d96c863ee2cab2c1a98261066d3b1f68467b9f8549cd6cbc7aa5d6e69d38",
+      "nix_sri": "sha256-+wXZbIY+4sqywamCYQZtOx9oRnufhUnNbLx6pdbmnTg="
+    },
+    "windows_x64_portable": {
+      "name": "DeskPort-2.9.3-windows-x64-portable-full-test-20261201-101954-082f6e8d.zip",
+      "size": 56639661,
+      "sha256": "4589f4b2c5b11d8e4163070daded0f1e075b4089cfdefdd6fb011178a562118d",
+      "nix_sri": "sha256-RYn0ssWxHY5BYwcNre0PHgdbQInP3v3W+wEReKViEY0="
+    }
+  },
+  "rollback_previous_test_id": "test-20261201-083830-745c7d40",
+  "verification": {
+    "pre_commit_checks": [
+      "check-pc-support.py",
+      "test-live-rate-fallback.py",
+      "sync-translations.py --check",
+      "test-browser-translations.py",
+      "test-translations.py",
+      "test-core.py",
+      "test-terminal-connect.py",
+      "test-browser-gateway.py",
+      "test-browser-compat.mjs (42 checks)"
+    ],
+    "macos_gatekeeper_and_cli": "passed",
+    "linux_nix_native_build": "passed",
+    "windows_x64_cross_build": "passed"
+  }
+}
