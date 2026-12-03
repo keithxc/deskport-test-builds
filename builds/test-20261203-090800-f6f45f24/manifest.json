@@ -1,0 +1,67 @@
+{
+  "test_build_id": "test-20261203-090800-f6f45f24",
+  "created_utc": "2026-12-03T09:21:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_revision": "f6f45f24b563b93806ae5ec277167f92c1f2222c",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/f6f45f24b563b93806ae5ec277167f92c1f2222c.tar.gz",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "source_revision": "3b162a4e11733f80b16319254e1cb725ee48c3a0",
+    "source_archive_url": "https://github.com/keithxc/deskport/archive/3b162a4e11733f80b16319254e1cb725ee48c3a0.tar.gz",
+    "source_nar_hash": "sha256-5gbeNG9IOSsX4tzOt9sjaHv5gCzWsxjdME8Hqow1U/w=",
+    "nixpkgs_revision": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "store_path": "/nix/store/i5pkqmbbbdjn0a03jkc81axdm873p5k9-deskport-2.9.4",
+    "note": "Only winbuild/scripts/* changed between 3b162a4e and f6f45f24; application and Linux host sources are identical."
+  },
+  "assets": {
+    "windows_x64_setup": {
+      "name": "DeskPort-2.9.4-windows-x64-setup-full-test-20261203-090800-f6f45f24.exe",
+      "size": 41634599,
+      "sha256": "05e1aa3454baec2e8c1a83834dd87840a1ca7b5e467a2df787dedb4884ae08e6",
+      "nix_sri": "sha256-BeGqNFS67C6MGoODTdh4QKHKe15Gei33h97bSISuCOY="
+    },
+    "windows_x64_portable": {
+      "name": "DeskPort-2.9.4-windows-x64-portable-full-test-20261203-090800-f6f45f24.zip",
+      "size": 56657673,
+      "sha256": "9ac4be2388c2f241c6c96c66c3e0313cb9bc02f54fdf82ec4107bc913d269d1e",
+      "nix_sri": "sha256-msS+I4jC8kHGyWxmw+AxPLm8AvVP34LsQQe8kT0mnR4="
+    },
+    "windows_x64_build_metadata": {
+      "name": "DeskPort-2.9.4-windows-build-test-20261203-090800-f6f45f24.json",
+      "size": 895,
+      "sha256": "547885dd23fdd88ec1a31eb16ec3bcfff7b0d9d4418dac00af409c2d6d044680"
+    }
+  },
+  "rollback_previous_test_id": "test-20261203-053700-eee7307f",
+  "verification": {
+    "pre_commit_checks": [
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test",
+      "test-apply-host-patches.py",
+      "test-host-linux-keyboard.py",
+      "test-host-linux-touch.py",
+      "test-canvas-input.py",
+      "test-canvas-focus.py (8 passed)",
+      "test-transition-window.py",
+      "test-local-text-input.py",
+      "test-key-repeat.py",
+      "test-translations.py & test-browser-translations.py",
+      "test-host-lifecycle.py (--binding, default, --sessions)",
+      "test-browser-host.py (28 passed)",
+      "test-backend-timers.py (15 passed)",
+      "winbuild/scripts/test-build-paths.py (15 passed)"
+    ],
+    "github_ci_3b162a4e": {
+      "linux_build": "https://github.com/keithxc/deskport/actions/runs/47063647959",
+      "display_control_contracts": "https://github.com/keithxc/deskport/actions/runs/47063648040",
+      "windows_source_checks": "https://github.com/keithxc/deskport/actions/runs/47063647951"
+    },
+    "linux_nix_native_build": "passed",
+    "windows_x64_cross_build_and_audit": "passed"
+  }
+}
