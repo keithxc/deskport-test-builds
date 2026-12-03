@@ -1,0 +1,42 @@
+{
+  "test_build_id": "test-20261203-053700-eee7307f",
+  "created_utc": "2026-12-03T05:52:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_revision": "eee7307f90d56072b44922a7ea7a0e5bc4718ac4",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/eee7307f90d56072b44922a7ea7a0e5bc4718ac4.tar.gz",
+  "source_nar_hash": "sha256-gVZ6d4Qm7xDVCWWKSvaQo85uzN+FLT7Cn3oNQTjeTk0=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "store_path": "/nix/store/64kfhmjkz6x3yn4plkkwncpwwwr0dida-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98532341,
+      "sha256": "fc851772c88a43de9a9ace8c2ca80ed444d6c81e0941105a5b6714f958f59443",
+      "nix_sri": "sha256-/IUXcsiKQ96ams6MLKgO1ETWyB4JQRBaW2cU+Vj1lEM=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261202-091135-ae9d0d3d",
+  "verification": {
+    "pre_commit_checks": [
+      "check-pc-support.py",
+      "check-build-privacy.py",
+      "test-core.py (Qt 6.12 workspace contract)",
+      "test-ffmpeg-compat.py (FFmpeg 9.0.2 and FFmpeg 8.1.2)",
+      "test-plvk-color.py (NixOS 26.11 and NixOS 26.05)",
+      "Full CI suite under NixOS 26.11 (Qt 6.12.0, GCC 16.2, FFmpeg 9.0.2, Python 3.14)",
+      "NixOS 26.05 backwards-compatibility flake build and smoke check"
+    ],
+    "macos_gatekeeper_and_cli": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
