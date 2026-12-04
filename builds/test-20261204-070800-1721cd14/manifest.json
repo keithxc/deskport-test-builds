@@ -1,0 +1,46 @@
+{
+  "test_build_id": "test-20261204-070800-1721cd14",
+  "created_utc": "2026-12-04T07:23:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_revision": "1721cd14c1cf8c0a2a15358ab8a305ae1067fcae",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/1721cd14c1cf8c0a2a15358ab8a305ae1067fcae.tar.gz",
+  "source_nar_hash": "sha256-D6OITt9aFXi8LKDtilVHNl7PLRMu8ctl5+Q+3ZCpLCI=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "store_path": "/nix/store/xp6i3bl5x70gj00n7g2vh761y81hy9j4-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98572711,
+      "sha256": "619025ae021c1e07e201c82e299252f6aca5154407f1f227ab7ceffbf64a26f4",
+      "nix_sri": "sha256-YZAlrgIcHgfiAcguKZJS9qylFUQH8fInq3zv+/ZKJvQ=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261203-053700-eee7307f",
+  "verification": {
+    "pre_commit_checks": [
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test",
+      "test-core.py",
+      "test-translations.py",
+      "test-windows-display-service.py",
+      "test-host-lifecycle.py (--ui, --binding, --cli, --sessions)",
+      "test-browser-host.py, test-browser-gateway.py, test-browser-translations.py, test-browser-compat.mjs",
+      "test-backend-timers.py (Linux and macOS)",
+      "test-canvas-focus.py, test-canvas-input.py, test-transition-window.py, test-local-text-input.py, test-key-repeat.py",
+      "test-mac-clipboard.py, test-fix-macos-dependencies.py",
+      "file-bounds-guard.py (0 violations, all DeskPort-owned files within bounds)"
+    ],
+    "macos_gatekeeper_and_cli": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
