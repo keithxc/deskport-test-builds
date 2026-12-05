@@ -1,0 +1,59 @@
+{
+  "test_build_id": "test-20261205-160729-16419b72",
+  "created_utc": "2026-12-05T16:33:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_revision": "16419b72355b6605747ca4d43ed1f87e3485ab70",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/16419b72355b6605747ca4d43ed1f87e3485ab70.tar.gz",
+  "source_nar_hash": "sha256-xWOwd532WyZpePxJua7fNJZFYnvEtt4h8O3ia/QK/FM=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "store_path": "/nix/store/f3j5p5s5byw6mhdcci216gjxj8djj0ry-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98577497,
+      "sha256": "f65678e5e7525b661edcf8935d5ecf35fb75d8dd7fdbe92770ad216dfb422a95",
+      "nix_sri": "sha256-9lZ45edSW2Ye3PiTXV7PNft12N1/2+kncK0hbftCKpU=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    },
+    "windows_x64_setup": {
+      "name": "DeskPort-2.9.4-windows-x64-setup-full-test-20261205-160729-16419b72.exe",
+      "size": 41644825,
+      "sha256": "ec46057a6a5df5d55ced995e24f8dc0139ef7950962b1b74c5f17ed6990d78b4",
+      "nix_sri": "sha256-7EYFempd9dVc7ZleJPjcATnveVCWKxt0xfF+1pkNeLQ="
+    },
+    "windows_x64_portable": {
+      "name": "DeskPort-2.9.4-windows-x64-portable-full-test-20261205-160729-16419b72.zip",
+      "size": 56702592,
+      "sha256": "e893ffc19c076583ee64965ec7c04a9aa51a36fb7675094612ac75b2659e5766",
+      "nix_sri": "sha256-6JP/wZwHZYPuZJZex8BKmqUaNvt2dQlGEqx1smWeV2Y="
+    },
+    "windows_x64_build_metadata": {
+      "name": "DeskPort-2.9.4-windows-build-test-20261205-160729-16419b72.json",
+      "size": 895,
+      "sha256": "ab18dcffab209a829a45c86bc9689880485f050db0ec849f89b1a79811861b06"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261204-092300-169a520f",
+  "verification": {
+    "pre_commit_checks": [
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test",
+      "file-bounds-guard.py (927 files checked, 0 violations)",
+      "test-fec-nanors.py (macOS arm64 NEON + ASan/UBSan and Linux x86_64 SIMD)",
+      "test-video-resume.py",
+      "winbuild/scripts/test-build-paths.py (15/15)"
+    ],
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build_and_smoke": "passed",
+    "windows_x64_cross_build_and_audit": "passed"
+  }
+}
