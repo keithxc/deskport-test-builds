@@ -1,0 +1,50 @@
+{
+  "test_build_id": "test-20261211-072600-20ee2936",
+  "created_utc": "2026-12-11T07:55:16Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/data-saver-speed-clarity",
+  "source_revision": "20ee29368e1b0fa24c66fb7b935beef2afde8544",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/20ee29368e1b0fa24c66fb7b935beef2afde8544.tar.gz",
+  "source_nar_hash": "sha256-SrN86ot/Km2bgGzuoTS+Gbww5/wp53x6aT4deznSpO8=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "9d44de083e7a0b27afd02f5f1313cecc9795964a",
+  "core_nar_hash": "sha256-yQCxRlGW898t91hbKoy3AhEYzmX7j8SX5hlmKpO9qOA=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/1kp49av9rybgswrhxaid8xvq7q84kxp7-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98601480,
+      "sha256": "ec468df349c1a9982317f2be3f3539de202a478f9c404a9f05f9e8d385842ee9",
+      "nix_sri": "sha256-7EaN80nBqZgjF/K+PzU53iAqR4+cQEqfBfno04WELuk=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261211-031520-c756937f",
+  "verification": {
+    "pre_commit_checks": [
+      "check-build-privacy.py",
+      "check-pc-support.py",
+      "check-pc-support.py --self-test",
+      "test-core.py",
+      "test-picture-quality.py",
+      "test-vt-clock.py",
+      "test-smart-stream.py",
+      "test-host-cadence-overlay.py",
+      "test-host-rate-overlay.py",
+      "test-host-video-pause.py",
+      "test-apply-host-patches.py",
+      "test-translations.py",
+      "test-saver-regression.py (Apple Silicon M4 VideoToolbox hardware replay)"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build_and_smoke": "passed"
+  }
+}
