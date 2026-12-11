@@ -1,0 +1,47 @@
+{
+  "test_build_id": "test-20261211-143028-941c0c3f",
+  "created_utc": "2026-12-11T14:42:49Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/data-saver-speed-clarity",
+  "source_revision": "941c0c3f5bedab7c332e4f9644a37034e61755bf",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/941c0c3f5bedab7c332e4f9644a37034e61755bf.tar.gz",
+  "source_nar_hash": "sha256-kiUrka2HLHBIAOtV+j9p5WIC9jdkPUpsXhJpRV99Z9A=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "9d44de083e7a0b27afd02f5f1313cecc9795964a",
+  "core_nar_hash": "sha256-yQCxRlGW898t91hbKoy3AhEYzmX7j8SX5hlmKpO9qOA=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/szqazvcrj43naf3jq4q7vsr7nwvip5nx-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98602143,
+      "sha256": "c5aae4e412ab24ed18329e51b3099316bf158d34608afec70b07e906d998dedf",
+      "nix_sri": "sha256-xark5BKrJO0YMp5RswmTFr8VjTRgiv7HCwfpBtmY3t8=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261211-072600-20ee2936",
+  "verification": {
+    "pre_commit_checks": [
+      "test-smart-stream.py",
+      "test-pacer-resources.py",
+      "test-desktop-state.py",
+      "test-transition-window.py",
+      "test-host-cadence-overlay.py",
+      "test-host-rate-overlay.py",
+      "test-apply-host-patches.py",
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_info_plist_audit": "DeskPortTestBuildID and DeskPortSourceRevision verified",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
