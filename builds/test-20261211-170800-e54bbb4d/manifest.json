@@ -1,0 +1,47 @@
+{
+  "test_build_id": "test-20261211-170800-e54bbb4d",
+  "created_utc": "2026-12-11T17:41:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/data-saver-speed-clarity",
+  "source_revision": "e54bbb4d9f9ce45b6328d75d6c17e649c141ead3",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/e54bbb4d9f9ce45b6328d75d6c17e649c141ead3.tar.gz",
+  "source_nar_hash": "sha256-R92oGR8BxPkuMzpb8VcYJMA0Lq8xJbWFVkvT+JxzCs4=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "9d44de083e7a0b27afd02f5f1313cecc9795964a",
+  "core_nar_hash": "sha256-yQCxRlGW898t91hbKoy3AhEYzmX7j8SX5hlmKpO9qOA=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/fxjg7389bn7177dl8k699g6vix01kcfl-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98602184,
+      "sha256": "909586c2ee19359c0a08b54c2f18fc29fa5e418e08da8ba96ea8e3bb161340b1",
+      "nix_sri": "sha256-kJWGwu4ZNZwKCLVMLxj8KfpeQY4I2oupbqjjuxYTQLE=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261211-143028-941c0c3f",
+  "verification": {
+    "pre_commit_checks": [
+      "test-apply-host-patches.py",
+      "test-host-vulkan-dmabuf-layout.py",
+      "test-host-lifecycle.py --binding",
+      "test-host-lifecycle.py",
+      "test-host-lifecycle.py --sessions",
+      "test-browser-host.py",
+      "test-backend-timers.py",
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_info_plist_audit": "DeskPortTestBuildID and DeskPortSourceRevision verified",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
