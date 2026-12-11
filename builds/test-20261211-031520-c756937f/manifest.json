@@ -1,0 +1,48 @@
+{
+  "test_build_id": "test-20261211-031520-c756937f",
+  "created_utc": "2026-12-11T03:48:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "c756937f0d62325ff214fc2e5d0eebb78ca6c090",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/c756937f0d62325ff214fc2e5d0eebb78ca6c090.tar.gz",
+  "source_nar_hash": "sha256-25ixT01prjcbYKT4GpFacZF8MjTBwia1rfSLdq6boMw=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "93e78be16d84ea291e668a5d0900060c73c55e60",
+  "core_nar_hash": "sha256-YgsWFNcqMw4lGU7ugvja1QmAvqb1E3D+gMtyLwgYKJ4=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/qy7mn2kwsn4pr0pl36zcc6g1k7d9871x-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98581014,
+      "sha256": "43c7d5b65b45d6c6362f671086c1515bd3eb22c37eb48141782567bdbcedd876",
+      "nix_sri": "sha256-Q8fVtltF1sY2L2cQhsFRW9PrIsN+tIFBeCVnvbzt2HY=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261210-070535-c429d06d",
+  "verification": {
+    "pre_commit_checks": [
+      "check-build-privacy.py",
+      "check-pc-support.py",
+      "check-pc-support.py --self-test",
+      "test-picture-quality.py",
+      "test-vt-clock.py",
+      "test-smart-stream.py",
+      "test-host-cadence-overlay.py",
+      "test-host-rate-overlay.py",
+      "test-host-video-pause.py",
+      "test-apply-host-patches.py",
+      "test-saver-regression.py (Apple Silicon M4 VideoToolbox hardware replay, seeds 47 and 20261102)"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build_and_smoke": "passed"
+  }
+}
