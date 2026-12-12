@@ -1,0 +1,46 @@
+{
+  "test_build_id": "test-20261212-233500-452f114a",
+  "created_utc": "2026-12-12T15:48:00Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "452f114aa6be48c2d9c719b2cd630e8f3da0fa39",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/452f114aa6be48c2d9c719b2cd630e8f3da0fa39.tar.gz",
+  "source_nar_hash": "sha256-lcMu60L7CS+nf0MTiyoQM90GlEFQEVdgE61NAD9/OQA=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "c9c4badc38f3ab019d172bb6134f2016cc5f5a88",
+  "core_nar_hash": "sha256-ro3gGDg5ntYYePLg0Dahdnp+814F9+kysjwDoEm1L8g=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/bws3fd1wl6kc7vi7q9yn2pa127xvcjcj-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98610233,
+      "sha256": "d2cb3f13433c7c054b6c8bf51d182fdf4b777b49a9ecfb9f9b36ae6e6f8e8e42",
+      "nix_sri": "sha256-0ss/E0M8fAVLbIv1HRgv30t3e0mp7Pufmzaubm+OjkI=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261212-215000-05ce5664",
+  "verification": {
+    "pre_commit_checks": [
+      "test-picture-quality.py",
+      "test-host-video-pause.py",
+      "test-apply-host-patches.py",
+      "test-host-rate-overlay.py",
+      "test-smart-stream.py",
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test",
+      "check-pc-support.py"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_info_plist_audit": "DeskPortTestBuildID verified",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
