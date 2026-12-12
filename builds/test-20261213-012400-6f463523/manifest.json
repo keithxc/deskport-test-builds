@@ -1,0 +1,48 @@
+{
+  "test_build_id": "test-20261213-012400-6f463523",
+  "created_utc": "2026-12-12T17:35:22Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/data-saver-speed-clarity",
+  "source_revision": "6f463523c0de8017c8737d53050cb909ce97ba87",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/6f463523c0de8017c8737d53050cb909ce97ba87.tar.gz",
+  "source_nar_hash": "sha256-N0a3a1omipSQ07oKpXoMTLYLVGZZPXmgPTxVZVOGDLI=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "c9c4badc38f3ab019d172bb6134f2016cc5f5a88",
+  "core_nar_hash": "sha256-ro3gGDg5ntYYePLg0Dahdnp+814F9+kysjwDoEm1L8g=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/ys7xa0gy68vikmp5x52jnjcmxajlwhg6-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98612636,
+      "sha256": "b96768145f43358216d40bc9659692cd07e7bf4c848e2beb722bf0d41b8f2202",
+      "nix_sri": "sha256-uWdoFF9DNYIW1AvJZZaSzQfnv0yEjivrcivw1BuPIgI=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261212-233500-452f114a",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/picture-quality.cpp",
+      "tests/test-apply-host-patches.py",
+      "tests/test-browser-host.py",
+      "tests/test-host-lifecycle.py --binding",
+      "tests/test-host-lifecycle.py --sessions",
+      "tests/test-host-lifecycle.py",
+      "tests/test-backend-timers.py",
+      "tests/test-translations.py",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_info_plist_audit": "DeskPortTestBuildID verified",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
