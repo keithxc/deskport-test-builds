@@ -1,0 +1,51 @@
+{
+  "test_build_id": "test-20261212-145600-0982d7d8",
+  "created_utc": "2026-12-12T07:10:30Z",
+  "version": "2.9.4",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/data-saver-speed-clarity",
+  "source_revision": "0982d7d83fe80e3375c84b3c40c284cd1c3d0372",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/0982d7d83fe80e3375c84b3c40c284cd1c3d0372.tar.gz",
+  "source_nar_hash": "sha256-ynbWvk2qETyVLjG6hzEBPBjFnnzmWqaBsw3TKYCC2gU=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "e63f5d39dfe3db7723de8fcd05ffe955a0359a52",
+  "core_nar_hash": "sha256-eVnGS7nAMGRIujBVOzzHYp329ZkZTHby41MKNZOAcUQ=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/jpdrgbs4jbyy5pjhqqjk0zg7ghddrwng-deskport-2.9.4"
+  },
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.4-macos-arm64.zip",
+      "size": 98604324,
+      "sha256": "e5294936f6ed57a1da0d3f279545fc88c2b7dff9b6cb245a3c453153432e0027",
+      "nix_sri": "sha256-5SlJNvbtV6HaDT8nlUX8iMK33/m2yyRaPEUxU0MuACc=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.4",
+  "rollback_previous_test_id": "test-20261211-170800-e54bbb4d",
+  "verification": {
+    "pre_commit_checks": [
+      "test-apply-host-patches.py",
+      "test-host-vulkan-dmabuf-layout.py",
+      "test-core.py",
+      "test-translations.py",
+      "test-host-lifecycle.py --binding",
+      "test-host-lifecycle.py",
+      "test-browser-host.py",
+      "test-backend-timers.py",
+      "test-desktop-state.py",
+      "test-device-preferences.py",
+      "test-live-rate-fallback.py",
+      "check-build-privacy.py",
+      "check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "macos_info_plist_audit": "DeskPortTestBuildID verified",
+    "macos_gatekeeper_and_stapler": "passed",
+    "linux_nix_native_build": "passed"
+  }
+}
