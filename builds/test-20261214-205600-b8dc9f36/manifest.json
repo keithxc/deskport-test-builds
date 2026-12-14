@@ -1,0 +1,34 @@
+{
+  "test_build_id": "test-20261214-205600-b8dc9f36",
+  "created_utc": "2026-12-14T13:10:00Z",
+  "version": "2.9.5",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "perf/scroll-pacer-token-bucket",
+  "source_revision": "b8dc9f36c365b065c1e2460fbc78ce1092bbc0c6",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/b8dc9f36c365b065c1e2460fbc78ce1092bbc0c6.tar.gz",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "9cbfc2f5494868bad017e851d9b84e71ae9bd262",
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.5-macos-arm64.zip",
+      "size": 98640725,
+      "sha256": "ad3a4f0a6085a411b0e86579296a40a1fae19899ff8fd07fa270dcffa3a616c3",
+      "nix_sri": "sha256-rTpPCmCFpBGw6GV5KWpAofrhmJn/j9B/onDc/6OmFsM=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "rollback_previous_release": "v2.9.5",
+  "rollback_previous_test_id": "test-20261214-172700-9b471372",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-apply-host-patches.py",
+      "tests/smart-stream.cpp (ScrollPacer token-bucket + burst pacing)",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test",
+      "DESKPORT_HOST_PREPARE_ONLY=1 bash scripts/build-macos-host.sh"
+    ],
+    "macos_info_plist_audit": "DeskPortTestBuildID + DeskPortSourceRevision verified",
+    "macos_gatekeeper_and_stapler": "passed (161 Mach-O + 39 bundles + Sunshine loader smoke)"
+  }
+}
