@@ -1,0 +1,37 @@
+{
+  "test_build_id": "test-20261214-094300-a6fd15bd",
+  "created_utc": "2026-12-14T01:45:26Z",
+  "version": "2.9.5",
+  "channel": "private-test",
+  "target_scope": "linux-x86_64-only",
+  "repository": "keithxc/deskport",
+  "source_branch": "feat/lucide-icons",
+  "source_revision": "a6fd15bd935a7bd341a087775bbc8e9f0b179167",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/a6fd15bd935a7bd341a087775bbc8e9f0b179167.tar.gz",
+  "source_nar_hash": "sha256-GB4M5itMfHwB1SImO/2corTeRBBm4ibi3h6ms00w1os=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "0341b0a6096f6aaccbe40e2a65eeab7004d1dce6",
+  "core_nar_hash": "sha256-3efadgMzBNBwDaizfy9ntD1dDCZPfhor2c50swLI3Nw=",
+  "linux_x86_64_nix": {
+    "flake_attr": "packages.x86_64-linux.default",
+    "nixpkgs_revision": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+    "store_path": "/nix/store/758853j10kz2jj9854z47pq961sh5ynm-deskport-2.9.5"
+  },
+  "assets": {},
+  "rollback_previous_release": "v2.9.5",
+  "rollback_previous_source_revision": "6d2a1b3b94a4ee62dab0cda04472690fb8bdbfa9",
+  "verification": {
+    "pre_commit_checks": [
+      "scripts/sync-icons.py --check",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test",
+      ".github/scripts/check-pc-support.py",
+      "tests/test-translations.py",
+      "tests/test-browser-translations.py",
+      "tests/test-live-rate-fallback.py",
+      "tests/test-browser-compat.mjs"
+    ],
+    "cross_platform_nar_parity": "verified (macOS arm64 == Linux x86_64)",
+    "linux_nix_native_build": "passed (preBuild sync-icons.py --check + LUCIDE-LICENSE.txt installed)"
+  }
+}
