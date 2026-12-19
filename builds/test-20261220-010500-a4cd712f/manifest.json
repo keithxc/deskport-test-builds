@@ -1,0 +1,50 @@
+{
+  "test_build_id": "test-20261220-010500-a4cd712f",
+  "created_utc": "2026-12-19T17:17:51Z",
+  "version": "2.9.6",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "feat/embedded-tailscale",
+  "source_revision": "a4cd712fb57c745cf98ee0ea7e17df86680b7227",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/a4cd712fb57c745cf98ee0ea7e17df86680b7227.tar.gz",
+  "source_archive_nar_sha256": "sha256-CfYE77Xg6FxOZBS8Z3nQhV46YJ03S/UKceCAFJiry/k=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "3b4661d5e402e1d77196ffe96bb03a1e74019cfa",
+  "core_nar_sha256": "sha256-Vk0hjhngPzFaE2M8ClmqMOXrewkopKg8pd3E36NKh1M=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.6-macos-arm64.zip",
+      "size": 105716026,
+      "sha256": "b4e69307005a93612365d8002458d49f6cd0ab330dd356ca350da8f8fec6e8c3",
+      "nix_sri": "sha256-tOaTBwBak2EjZdgAJFjUn2zQqzMN01bKNQ2o+P7G6MM=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/aqh07jqnd0sxxk3spbbh53jf82d2i81n-deskport-2.9.6"
+  },
+  "rollback_previous_test_id": "test-20261220-001800-43cfb9e5",
+  "rollback_previous_source_revision": "43cfb9e5124cc6dc5cc445de97c0b34db0c30685",
+  "verification": {
+    "pre_commit_checks": [
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test",
+      "tests/test-macos-window-maximizer.py (O2 + ASan)",
+      "tests/test-host-lifecycle.py --binding (195/195)",
+      "tests/test-host-lifecycle.py",
+      "tests/test-host-lifecycle.py --sessions (22/22)",
+      "tests/test-browser-host.py (29/29)",
+      "tests/test-backend-timers.py (16/16)"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Notarized Developer ID + stapler validated + Sunshine loader smoke)",
+    "linux_x86_64_build": "native Nix package built with TSNetKit v0.2.0"
+  }
+}
