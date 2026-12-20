@@ -1,0 +1,51 @@
+{
+  "test_build_id": "test-20261220-172500-876632d8",
+  "created_utc": "2026-12-20T09:38:08Z",
+  "version": "2.9.6",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "feat/embedded-tailscale",
+  "source_revision": "876632d87dde8bd93e44ab3669e62820010176e2",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/876632d87dde8bd93e44ab3669e62820010176e2.tar.gz",
+  "source_archive_nar_sha256": "sha256-sbo624M4GyxkSyDzuAD0RnLrbWe402dl1kxS92ex3ns=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "cd4f72ec555b52dc942994e1a9ee5813f6d7bb96",
+  "core_nar_sha256": "sha256-4a/Wj83X+wDeEqJMu2sWFnnHTkNVe6ijY0Xz8hH0jQA=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.6-macos-arm64.zip",
+      "size": 105811247,
+      "sha256": "9210b4dd5345f9928043a6b2ea5f833e7a3d8fc1491dfebd20dab173d0b941f4",
+      "nix_sri": "sha256-khC03VNF+ZKAQ6ay6l+DPno9j8FJHf69INqxc9C5QfQ=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/32fjcaq28qx20xdvkzkajf82qx88s560-deskport-2.9.6"
+  },
+  "rollback_previous_test_id": "test-20261220-010500-a4cd712f",
+  "rollback_previous_source_revision": "a4cd712fb57c745cf98ee0ea7e17df86680b7227",
+  "verification": {
+    "pre_commit_checks": [
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py",
+      "scripts/sync-icons.py --check",
+      "tests/test-core.py --skip-deferred-seamless",
+      "tests/test-translations.py",
+      "tests/test-compiled-translations.py (20,471 compiled entries)",
+      "tests/test-device-preferences.py (10/10)",
+      "tests/test-host-lifecycle.py --ui (33/33)",
+      "tests/test-host-lifecycle.py --binding (195/195)"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Notarized Developer ID + stapler validated + Sunshine loader smoke)",
+    "linux_x86_64_build": "native Nix package built with polished Tailscale UI and 22-locale translations"
+  }
+}
