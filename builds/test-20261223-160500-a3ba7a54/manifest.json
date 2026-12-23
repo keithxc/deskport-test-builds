@@ -1,0 +1,53 @@
+{
+  "test_build_id": "test-20261223-160500-a3ba7a54",
+  "created_utc": "2026-12-23T08:23:02Z",
+  "version": "2.9.6",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "a3ba7a5454232ec75735a5e18cf8e123131a2c94",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/a3ba7a5454232ec75735a5e18cf8e123131a2c94.tar.gz",
+  "source_archive_nar_sha256": "sha256-FgZFOlS86YsRhFylJnEyaQb+iMWd1I4FO8Z1Ni5LM+o=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "d973f49b39ed00cb65caf9342a95394c6510cbeb",
+  "core_nar_sha256": "sha256-Z7XIhDlzP9bbz7aGsWC+Fmfrc4GJ/Yi9hcav/ykxU+Q=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.6-macos-arm64.zip",
+      "size": 105842977,
+      "sha256": "4817afbdc4613e91cee909020376ceeb53d08362956ae1318c2cdadd6d9b9439",
+      "nix_sri": "sha256-SBevvcRhPpHO6QkCA3bO61PQg2KVauExjCza3W2blDk=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/7qh2rghqb4chl2v7vr48d6arfgyn8hpc-deskport-2.9.6"
+  },
+  "rollback_previous_test_id": "test-20261223-153000-b44dd63e",
+  "rollback_previous_source_revision": "b44dd63e9d3b8a9536835645fc84d4bb812cf122",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-smart-stream.py",
+      "tests/test-video-unpadded-tail.py",
+      "tests/test-host-cadence-overlay.py",
+      "tests/test-host-rate-overlay.py",
+      "tests/test-host-video-pause.py",
+      "tests/test-picture-quality.py",
+      "tests/test-host-audio-silence.py",
+      "tests/test-apply-host-patches.py",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test",
+      ".github/scripts/check-pc-support.py"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Developer ID signed, Apple notarized, stapled, extracted ZIP passed Gatekeeper and bundled Sunshine loader smoke)",
+    "linux_x86_64_build": "native Nix package verified from main commit a3ba7a54"
+  }
+}
