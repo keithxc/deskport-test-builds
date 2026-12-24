@@ -1,0 +1,52 @@
+{
+  "test_build_id": "test-20261224-173000-80775bbc",
+  "created_utc": "2026-12-24T09:47:00Z",
+  "version": "2.9.7",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "80775bbcb372b0d1e76c0fca7b4a3dd969a917af",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/80775bbcb372b0d1e76c0fca7b4a3dd969a917af.tar.gz",
+  "source_archive_nar_sha256": "sha256-aBvIIcxCHCrvolkK1Q2llQPkK1hxuzkbbsHGF6117II=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "ed4a79b466c1934c259f063f16ed913d00686200",
+  "core_nar_sha256": "sha256-7L4pBmjtZjiRBnFJxGjUm7cwrHWYFOaVHU3w7AkU9zw=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.7-macos-arm64.zip",
+      "size": 105982383,
+      "sha256": "32e361fa1aa90ec3fd283386449d2557723b5da6a8c4d7480df28634fa0175fe",
+      "nix_sri": "sha256-MuNh+hqpDsP9KDOGRJ0lV3I7XaaoxNdIDfKGNPoBdf4=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified (includes DeskPortVirtualHID.app)"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/ra2hsksasn0f7wsdb4g2zq0pka8nqidz-deskport-2.9.7"
+  },
+  "rollback_previous_mynix_commit": "ca64d01b92fe401f6e6c91bfc6aeb2e6c01e3f2c",
+  "rollback_previous_source_revision": "4a362fff6827229535fa80730476d64b2b68a415",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-host-macos-virtualhid.py",
+      "tests/test-apply-host-patches.py",
+      "tests/test-canvas-input.py",
+      "tests/test-canvas-focus.py",
+      "tests/test-transition-window.py",
+      "tests/test-local-text-input.py",
+      "tests/test-key-repeat.py",
+      "tests/test-translations.py",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Developer ID signed, Apple notarized, stapled, extracted ZIP passed Gatekeeper, DeskPortVirtualHID.app verified, and bundled Sunshine loader smoke passed)",
+    "linux_x86_64_build": "native Nix package verified from main commit 80775bbc with native Linux test-canvas-input and test-canvas-focus (9/9) passing"
+  }
+}
