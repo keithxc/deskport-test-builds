@@ -1,0 +1,47 @@
+{
+  "test_build_id": "test-20261224-221600-56645dd5",
+  "created_utc": "2026-12-24T23:45:23Z",
+  "version": "2.9.7",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "56645dd5763e689bc447a3a0c80e3e4ea6ba3160",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/56645dd5763e689bc447a3a0c80e3e4ea6ba3160.tar.gz",
+  "source_archive_nar_sha256": "sha256-9kDOzzMuG1VGN+aWN1VPl2iYbdi3qR7W2F+ccwNjgdE=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "ed4a79b466c1934c259f063f16ed913d00686200",
+  "core_nar_sha256": "sha256-7L4pBmjtZjiRBnFJxGjUm7cwrHWYFOaVHU3w7AkU9zw=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.7-macos-arm64.zip",
+      "size": 105978902,
+      "sha256": "a4f690222266d7e1222a2fa904d826ecc357a499ed0c2a7954e33e882c58df00",
+      "nix_sri": "sha256-pPaQIiJm1+EiKi+pBNgm7MNXpJntDCp5VOM+iCxY3wA=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified (includes DeskPortVirtualHID.app)"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/cnh0sc02gz2w7jmc18hdrlqkyv8sy0vz-deskport-2.9.7"
+  },
+  "rollback_previous_mynix_commit": "2b1166700ecb39d8181cf70abe8bd8e8ef71c8f9",
+  "rollback_previous_source_revision": "b01eeecf240a3bd4634628d99580531d1e4ba727",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-host-macos-virtualhid.py (120-tap single-finger & 40-round multi-finger Contact Identifier < 30 regressions)",
+      "tests/test-apply-host-patches.py",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test",
+      "file-bounds-guard.py --staged"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Developer ID signed, Apple notarized, stapled, extracted ZIP passed Gatekeeper, DeskPortVirtualHID.app verified, and bundled Sunshine loader smoke passed)",
+    "linux_x86_64_build": "native Nix package verified from main commit 56645dd5 (/nix/store/cnh0sc02gz2w7jmc18hdrlqkyv8sy0vz-deskport-2.9.7)"
+  }
+}
