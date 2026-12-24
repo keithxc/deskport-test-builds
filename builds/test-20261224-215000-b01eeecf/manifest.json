@@ -1,0 +1,57 @@
+{
+  "test_build_id": "test-20261224-215000-b01eeecf",
+  "created_utc": "2026-12-24T14:02:57Z",
+  "version": "2.9.7",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "b01eeecf240a3bd4634628d99580531d1e4ba727",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/b01eeecf240a3bd4634628d99580531d1e4ba727.tar.gz",
+  "source_archive_nar_sha256": "sha256-4TmhvVgkeYKAPA2Zq4vmQ3UXQqwr08HBtqJOfaVt76k=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "ed4a79b466c1934c259f063f16ed913d00686200",
+  "core_nar_sha256": "sha256-7L4pBmjtZjiRBnFJxGjUm7cwrHWYFOaVHU3w7AkU9zw=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.7-macos-arm64.zip",
+      "size": 105981997,
+      "sha256": "752340ca9dae043062c52b2150fb188aa987470b31eea760e9a799ae9047ab68",
+      "nix_sri": "sha256-dSNAyp2uBDBixSshUPsYiqmHRwsx7qdg6aeZrpBHq2g=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified (includes DeskPortVirtualHID.app)"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/rv53pmxmlcfy8i0969im9j45sb8337wf-deskport-2.9.7"
+  },
+  "rollback_previous_mynix_commit": "0e9002bea2adb4469ce4a07bbe16d4aebac34598",
+  "rollback_previous_source_revision": "80775bbcb372b0d1e76c0fca7b4a3dd969a917af",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-apply-host-patches.py",
+      "tests/test-host-linux-touch.py",
+      "tests/test-host-macos-virtualhid.py",
+      "tests/test-canvas-input.py",
+      "tests/test-canvas-focus.py",
+      "tests/test-backend-timers.py",
+      "tests/test-host-lifecycle.py",
+      "tests/test-browser-host.py",
+      "tests/test-transition-window.py",
+      "tests/test-local-text-input.py",
+      "tests/test-key-repeat.py",
+      "tests/test-translations.py",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test"
+    ],
+    "github_actions_ci": "Linux build, Display control contracts, and Windows source checks all passed on b01eeecf",
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64",
+    "macos_gatekeeper_and_stapler": "passed (Developer ID signed, Apple notarized, stapled, extracted ZIP passed Gatekeeper, DeskPortVirtualHID.app verified, and bundled Sunshine loader smoke passed)",
+    "linux_x86_64_build": "native Nix package verified from main commit b01eeecf (/nix/store/rv53pmxmlcfy8i0969im9j45sb8337wf-deskport-2.9.7)"
+  }
+}
