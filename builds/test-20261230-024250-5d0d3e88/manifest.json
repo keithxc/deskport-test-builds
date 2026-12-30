@@ -1,0 +1,53 @@
+{
+  "test_build_id": "test-20261230-024250-5d0d3e88",
+  "created_utc": "2026-12-30T02:58:00Z",
+  "version": "2.9.8",
+  "channel": "private-test",
+  "repository": "keithxc/deskport",
+  "source_branch": "main",
+  "source_revision": "5d0d3e88864a3eb7ef92bf11f66ea12074cff0ee",
+  "source_archive_url": "https://github.com/keithxc/deskport/archive/5d0d3e88864a3eb7ef92bf11f66ea12074cff0ee.tar.gz",
+  "source_archive_nar_sha256": "sha256-Ojc7ruHtx15nr4TVMU0pMBYZMCwFl1YHAl6LCTrTufQ=",
+  "core_repository": "keithxc/deskport-core",
+  "core_revision": "ed4a79b466c1934c259f063f16ed913d00686200",
+  "core_nar_sha256": "sha256-7L4pBmjtZjiRBnFJxGjUm7cwrHWYFOaVHU3w7AkU9zw=",
+  "tsnetkit_repository": "keithxc/tsnetkit",
+  "tsnetkit_revision": "b69d095f6c1bc38863b4a95bd40ac202fd15b776",
+  "tsnetkit_nar_sha256": "sha256-YFzGjeNHRirEN30noFVgzU89GmoC1c9e0RKMwx1WxAQ=",
+  "targets": [
+    "aarch64-darwin",
+    "x86_64-linux"
+  ],
+  "assets": {
+    "macos_arm64_zip": {
+      "name": "DeskPort-2.9.8-macos-arm64.zip",
+      "size": 106055106,
+      "sha256": "f897f9c4283170e6b9bf2017421db949c4de8b67de783389c8e7287cc16df293",
+      "nix_sri": "sha256-+Jf5xCgxcOa5vyAXQh25ScTei2feeDOJyOcofMFt8pM=",
+      "signing": "Developer ID Application + Apple notarized + stapled + Gatekeeper verified (includes DeskPortVirtualHID.app)"
+    }
+  },
+  "nix_outputs": {
+    "x86_64_linux_package": "/nix/store/szzvx1kihgd80glcgabjmjzkix6l4mh8-deskport-2.9.8"
+  },
+  "rollback_previous_mynix_commit": "18382be3b04721523d5e3ea7f04c5fbf01402cef",
+  "rollback_previous_source_revision": "103616f7d375c943e566f860473bbba2dce6ac05",
+  "verification": {
+    "pre_commit_checks": [
+      "tests/test-mcp-server.py (8/8: router local policy block, clean IDR/region crop, touch/pen, batch, loopback 127.0.0.1 read-only web preview)",
+      "tests/test-host-lifecycle.py --binding (197/197)",
+      "tests/test-host-lifecycle.py",
+      "tests/test-host-lifecycle.py --sessions (22/22)",
+      "tests/test-browser-host.py (29/29)",
+      "tests/test-backend-timers.py (16/16)",
+      "tests/test-session-recovery.py",
+      "tests/test-live-rate-fallback.py",
+      "tests/test-terminal-connect.py (7/7)",
+      "scripts/check-build-privacy.py",
+      ".github/scripts/check-pc-support.py --self-test"
+    ],
+    "cross_platform_nar_check": "identical on macOS arm64 and Linux x86_64 (sha256-Ojc7ruHtx15nr4TVMU0pMBYZMCwFl1YHAl6LCTrTufQ=)",
+    "macos_gatekeeper_and_stapler": "passed (Developer ID signed, Apple notarized, stapled, extracted ZIP passed Gatekeeper, DeskPortVirtualHID.app verified, and bundled Sunshine loader smoke passed)",
+    "linux_x86_64_build": "native Nix package verified from main commit 5d0d3e88 (/nix/store/szzvx1kihgd80glcgabjmjzkix6l4mh8-deskport-2.9.8)"
+  }
+}
